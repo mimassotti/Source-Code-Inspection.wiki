@@ -27,7 +27,7 @@ Atores	Cliente
 Sumário	Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.
 Complexidade	Médio
 Regras de Negócio	N/D
-Pré-condições	N/D
+Pré-condições	Fazer a solicitação do bilhete na maquina. 
 Pós-condição	O valor inserido é adicionado ao saldo total disponível.
 Pontos de Inclusão	N/D
 Pontos de Extensão	N/D
