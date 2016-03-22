@@ -58,7 +58,7 @@ Sumário	Um único bilhete de transporte é impresso.
 Complexidade	Fácil
 Regras de Negócio	N/D
 Pré-condições	N/D
-Pós-condição	Um bilhete é impresso e seu valor é debitado do saldo disponível.
+Pós-condição	A quantidade de bilhetes que o Cliente adquiriu é impresso e seu valor é debitado do saldo disponível.
 Pontos de Inclusão	N/D
 Pontos de Extensão	N/D
 
